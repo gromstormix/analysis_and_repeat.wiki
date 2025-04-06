@@ -1,3 +1,5 @@
-Welcome to the Code_examples wiki!
-`int a, b, c;
-a = b = c = 34;`
+**Использование:**
+```csharp
+var calc = new Calculator();
+int result = calc.Add(5, 3); // Вернет 8
+```
